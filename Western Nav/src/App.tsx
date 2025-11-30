@@ -84,6 +84,10 @@ export default function App() {
     };
     // --- END LOGIC ---
 
+    function startNavigation() {
+
+    }
+
     return (
         <div className="app-container">
             {/* App Header */}
@@ -198,7 +202,9 @@ export default function App() {
                                     </p>
                                 </div>
 
-                                <button className="start-navigation-button">
+                                <button className="start-navigation-button"
+                                        onClick = {startNavigation}>
+
                                     Start Navigation
                                 </button>
                             </div>

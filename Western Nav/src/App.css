@@ -1,12 +1,12 @@
 /* Define Colors (based on the original Tailwind classes) */
 :root {
     --color-primary: #5f249f; /* A purple tone */
-    --color-secondary: #f3f4f6; /* Light gray */
+    --color-secondary: rgba(205, 205, 205, 0.6); /* Light gray */
     --color-background: #f7f7f7; /* Off-white main background */
     --color-foreground: #1f2937; /* Dark text */
     --color-muted-foreground: #6b7280; /* Gray text */
     --color-white: #ffffff;
-    --color-border: #e5e7eb;
+    --color-border: rgba(229, 231, 235, 0.73);
 }
 
 /* Global Container and Layout */
@@ -80,7 +80,7 @@
 }
 
 .search-input {
-    width: 100%;
+    width: 267px;
     height: 3rem; /* h-12 */
     padding-left: 2.5rem; /* pl-10 */
     padding-right: 1rem;
@@ -125,6 +125,10 @@
     align-items: center;
     justify-content: space-between;
     transition: background-color 0.15s;
+}
+
+.suggestion-name {
+    color: #000000;
 }
 
 .suggestion-item:last-child {
