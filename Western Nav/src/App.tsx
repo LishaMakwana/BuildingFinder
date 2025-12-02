@@ -10,9 +10,9 @@ interface Building {
 }
 
 const buildings: Building[] = [
-    { name: "Spencer Engineering Building", code: "SEB", description: "Engineering programs and labs" },
-    { name: "Middlesex College", code: "MC", description: "Social Science departments" },
-    { name: "University Community Centre", code: "UCC", description: "Student services and activities" },
+    { name: "Spencer Engineering Building", code: "SEB", description: "Engineering Programs and Labs" },
+    { name: "Middlesex College", code: "MC", description: "Computer Science and Math Programs" },
+    { name: "University Community Centre", code: "UCC", description: "Student Services and Activities" },
 ];
 
 export default function App() {
