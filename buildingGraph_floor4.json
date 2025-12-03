@@ -1,0 +1,845 @@
+{
+  "ST.1-4": {
+    "floor": 4,
+    "x": 276,
+    "y": 712,
+    "type": "stairs",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "228": {
+    "floor": 4,
+    "x": 305,
+    "y": 658,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "230": {
+    "floor": 4,
+    "x": 318,
+    "y": 608,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "235": {
+    "floor": 4,
+    "x": 381,
+    "y": 585,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "239": {
+    "floor": 4,
+    "x": 465,
+    "y": 568,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "240": {
+    "floor": 4,
+    "x": 671,
+    "y": 446,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "240A": {
+    "floor": 4,
+    "x": 707,
+    "y": 371,
+    "type": "room",
+    "connections": [
+      "240"
+    ]
+  },
+  "245": {
+    "floor": 4,
+    "x": 727,
+    "y": 410,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "246": {
+    "floor": 4,
+    "x": 771,
+    "y": 389,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "247": {
+    "floor": 4,
+    "x": 757,
+    "y": 348,
+    "type": "room",
+    "connections": [
+      "TA.205"
+    ]
+  },
+  "248": {
+    "floor": 4,
+    "x": 805,
+    "y": 322,
+    "type": "room",
+    "connections": [
+      "TA.205"
+    ]
+  },
+  "249": {
+    "floor": 4,
+    "x": 831,
+    "y": 357,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "TA.205": {
+    "floor": 4,
+    "x": 801,
+    "y": 379,
+    "type": "hallway",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "222": {
+    "floor": 4,
+    "x": 373,
+    "y": 725,
+    "type": "room",
+    "connections": [
+      "TA.203",
+      "220"
+    ]
+  },
+  "220": {
+    "floor": 4,
+    "x": 455,
+    "y": 674,
+    "type": "room",
+    "connections": [
+      "TA.203",
+      "222"
+    ]
+  },
+  "ST.2-4": {
+    "floor": 4,
+    "x": 495,
+    "y": 633,
+    "type": "stairs",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "218": {
+    "floor": 4,
+    "x": 536,
+    "y": 615,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "215A": {
+    "floor": 4,
+    "x": 558,
+    "y": 663,
+    "type": "room",
+    "connections": [
+      "215"
+    ]
+  },
+  "215": {
+    "floor": 4,
+    "x": 616,
+    "y": 574,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "214": {
+    "floor": 4,
+    "x": 663,
+    "y": 543,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "213": {
+    "floor": 4,
+    "x": 709,
+    "y": 531,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "210": {
+    "floor": 4,
+    "x": 742,
+    "y": 495,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "209": {
+    "floor": 4,
+    "x": 795,
+    "y": 459,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "TA.203": {
+    "floor": 4,
+    "x": 628,
+    "y": 510,
+    "type": "hallway",
+    "connections": [
+      "ST.1-4",
+      "228",
+      "230",
+      "235",
+      "239",
+      "240",
+      "245",
+      "246",
+      "TA.205",
+      "249",
+      "222",
+      "220",
+      "ST.2-4",
+      "218",
+      "215",
+      "214",
+      "213",
+      "210",
+      "209",
+      "TA.202",
+      "TA.206"
+    ]
+  },
+  "TA.202": {
+    "floor": 4,
+    "x": 890,
+    "y": 457,
+    "type": "hallway",
+    "connections": [
+      "205",
+      "206",
+      "TA.201",
+      "TA.203"
+    ]
+  },
+  "205": {
+    "floor": 4,
+    "x": 859,
+    "y": 503,
+    "type": "washroom",
+    "connections": [
+      "TA.202"
+    ]
+  },
+  "206": {
+    "floor": 4,
+    "x": 902,
+    "y": 430,
+    "type": "room",
+    "connections": [
+      "TA.202"
+    ]
+  },
+  "TA.201": {
+    "floor": 4,
+    "x": 1025,
+    "y": 488,
+    "type": "hallway",
+    "connections": [
+      "202",
+      "201",
+      "TA.202",
+      "TA.208",
+      "204"
+    ]
+  },
+  "202": {
+    "floor": 4,
+    "x": 994,
+    "y": 537,
+    "type": "room",
+    "connections": [
+      "TA.201"
+    ]
+  },
+  "201": {
+    "floor": 4,
+    "x": 1052,
+    "y": 542,
+    "type": "room",
+    "connections": [
+      "TA.201"
+    ]
+  },
+  "TA.208": {
+    "floor": 4,
+    "x": 1133,
+    "y": 482,
+    "type": "hallway",
+    "connections": [
+      "TA.201",
+      "ELEV.A-4",
+      "TA.209",
+      "TA.206"
+    ]
+  },
+  "ELEV.A-4": {
+    "floor": 4,
+    "x": 1111,
+    "y": 442,
+    "type": "elevator",
+    "connections": [
+      "TA.208"
+    ]
+  },
+  "204": {
+    "floor": 4,
+    "x": 1025,
+    "y": 414,
+    "type": "room",
+    "connections": [
+      "TA.201"
+    ]
+  },
+  "ST.3-4": {
+    "floor": 4,
+    "x": 1185,
+    "y": 496,
+    "type": "stairs",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "286": {
+    "floor": 4,
+    "x": 1234,
+    "y": 492,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "285": {
+    "floor": 4,
+    "x": 1275,
+    "y": 519,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "284": {
+    "floor": 4,
+    "x": 1312,
+    "y": 543,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "283": {
+    "floor": 4,
+    "x": 1345,
+    "y": 563,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "282": {
+    "floor": 4,
+    "x": 1385,
+    "y": 590,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "281": {
+    "floor": 4,
+    "x": 1422,
+    "y": 609,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "280": {
+    "floor": 4,
+    "x": 1469,
+    "y": 628,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "ELEV.C-4": {
+    "floor": 4,
+    "x": 1511,
+    "y": 642,
+    "type": "elevator",
+    "connections": [
+      "TA.210"
+    ]
+  },
+  "264": {
+    "floor": 4,
+    "x": 1212,
+    "y": 375,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "265": {
+    "floor": 4,
+    "x": 1243,
+    "y": 406,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "266": {
+    "floor": 4,
+    "x": 1277,
+    "y": 430,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "267": {
+    "floor": 4,
+    "x": 1315,
+    "y": 454,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "268": {
+    "floor": 4,
+    "x": 1356,
+    "y": 474,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "269": {
+    "floor": 4,
+    "x": 1391,
+    "y": 493,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "270": {
+    "floor": 4,
+    "x": 1426,
+    "y": 515,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "271": {
+    "floor": 4,
+    "x": 1457,
+    "y": 536,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "272": {
+    "floor": 4,
+    "x": 1501,
+    "y": 555,
+    "type": "room",
+    "connections": [
+      "TA.209"
+    ]
+  },
+  "TA.209": {
+    "floor": 4,
+    "x": 1376,
+    "y": 533,
+    "type": "hallway",
+    "connections": [
+      "ST.3-4",
+      "264",
+      "265",
+      "266",
+      "267",
+      "268",
+      "269",
+      "270",
+      "271",
+      "272",
+      "286",
+      "285",
+      "284",
+      "283",
+      "282",
+      "281",
+      "280",
+      "TA.210"
+    ]
+  },
+  "TA.210": {
+    "floor": 4,
+    "x": 1523,
+    "y": 616,
+    "type": "hallway",
+    "connections": [
+      "TA.209",
+      "ELEV.C-4",
+      "TA.211",
+      "278"
+    ]
+  },
+  "TA.211": {
+    "floor": 4,
+    "x": 1594,
+    "y": 685,
+    "type": "hallway",
+    "connections": [
+      "275",
+      "275A",
+      "275B",
+      "275C",
+      "275D",
+      "275E",
+      "275F",
+      "275G",
+      "275H",
+      "275J",
+      "275K",
+      "275L",
+      "275M",
+      "ST.5-4"
+    ]
+  },
+  "278": {
+    "floor": 4,
+    "x": 1548,
+    "y": 673,
+    "type": "washroom",
+    "connections": [
+      "TA.210"
+    ]
+  },
+  "275": {
+    "floor": 4,
+    "x": 1633,
+    "y": 700,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275A": {
+    "floor": 4,
+    "x": 1595,
+    "y": 632,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275B": {
+    "floor": 4,
+    "x": 1621,
+    "y": 626,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275C": {
+    "floor": 4,
+    "x": 1652,
+    "y": 628,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275D": {
+    "floor": 4,
+    "x": 1681,
+    "y": 644,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275E": {
+    "floor": 4,
+    "x": 1703,
+    "y": 670,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275F": {
+    "floor": 4,
+    "x": 1713,
+    "y": 704,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275G": {
+    "floor": 4,
+    "x": 1668,
+    "y": 774,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275H": {
+    "floor": 4,
+    "x": 1638,
+    "y": 785,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275J": {
+    "floor": 4,
+    "x": 1600,
+    "y": 785,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275K": {
+    "floor": 4,
+    "x": 1568,
+    "y": 767,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275L": {
+    "floor": 4,
+    "x": 1546,
+    "y": 738,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "275M": {
+    "floor": 4,
+    "x": 1543,
+    "y": 710,
+    "type": "room",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "ST.5-4": {
+    "floor": 4,
+    "x": 1688,
+    "y": 740,
+    "type": "stairs",
+    "connections": [
+      "TA.211"
+    ]
+  },
+  "TA.206": {
+    "floor": 4,
+    "x": 1029,
+    "y": 346,
+    "type": "hallway",
+    "connections": [
+      "TA.203",
+      "TA.208",
+      "250",
+      "252",
+      "255",
+      "254",
+      "259",
+      "255E",
+      "260",
+      "253",
+      "204",
+      "258"
+    ]
+  },
+  "250X": {
+    "floor": 4,
+    "x": 905,
+    "y": 384,
+    "type": "room",
+    "connections": [
+      "TA.203"
+    ]
+  },
+  "253": {
+    "floor": 4,
+    "x": 943,
+    "y": 390,
+    "type": "room",
+    "connections": [
+      "TA.206"
+    ]
+  },
+  "250": {
+    "floor": 4,
+    "x": 869,
+    "y": 321,
+    "type": "room",
+    "connections": [
+      "TA.206"
+    ]
+  },
+  "252": {
+    "floor": 4,
+    "x": 870,
+    "y": 266,
+    "type": "room",
+    "connections": [
+      "TA.206"
+    ]
+  },
+  "254": {
+    "floor": 4,
+    "x": 955,
+    "y": 293,
+    "type": "room",
+    "connections": [
+      "TA.206"
+    ]
+  },
+  "254A": {
+    "floor": 4,
+    "x": 947,
+    "y": 235,
+    "type": "room",
+    "connections": [
+      "TA.254"
+    ]
+  },
+  "255": {
+    "floor": 4,
+    "x": 1031,
+    "y": 295,
+    "type": "room",
+    "connections": [
+      "TA.206",
+      "254",
+      "255A",
+      "255B",
+      "255C",
+      "255D",
+      "255E",
+      "260"
+    ]
+  },
+  "255A": {
+    "floor": 4,
+    "x": 1004,
+    "y": 231,
+    "type": "room",
+    "connections": [
+      "255"
+    ]
+  },
+  "255B": {
+    "floor": 4,
+    "x": 1045,
+    "y": 231,
+    "type": "room",
+    "connections": [
+      "255",
+      "255C"
+    ]
+  },
+  "255C": {
+    "floor": 4,
+    "x": 1105,
+    "y": 239,
+    "type": "room",
+    "connections": [
+      "255",
+      "255B"
+    ]
+  },
+  "255D": {
+    "floor": 4,
+    "x": 1170,
+    "y": 251,
+    "type": "room",
+    "connections": [
+      "255"
+    ]
+  },
+  "260": {
+    "floor": 4,
+    "x": 1199,
+    "y": 298,
+    "type": "room",
+    "connections": [
+      "255",
+      "TA.206"
+    ]
+  },
+  "255E": {
+    "floor": 4,
+    "x": 1140,
+    "y": 312,
+    "type": "room",
+    "connections": [
+      "255",
+      "TA.206"
+    ]
+  },
+  "259": {
+    "floor": 4,
+    "x": 1094,
+    "y": 302,
+    "type": "room",
+    "connections": [
+      "TA.206"
+    ]
+  }
+}
