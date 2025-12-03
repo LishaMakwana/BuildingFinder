@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiddleSex Classfinder - University of Western Ontario</title>
+    <!-- <link rel="stylesheet" href="styleMC.css"> -->
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Middlesex College Navigator</h1>
+            <p>AI implemented wayfinder used to simplfiy day to day tasks</p>
+        </div>
+        
+        <div class="content">
+            <div class="input-section">
+                <h2 style="margin-bottom: 20px; color: #4a148c;">Select your destination</h2>
+                
+                <div class="input-group">
+                    <label for="startRoom">Starting Room:</label>
+                    <input type="text" id="startRoom" placeholder="e.g., ENTRANCE, 1, 100" value="ENTRANCE">
+                </div>
+                
+                <div class="input-group">
+                    <label for="destRoom">Destination Room:</label>
+                    <input type="text" id="destRoom" placeholder="e.g., 255, 103, 369">
+                </div>
+                
+                <button class="btn" onclick="findPath()">Find Shortest Path</button>
+            </div>
+            
+            <div class="results-section">
+                <h2>Navigation Instructions</h2>
+                <div id="results">
+                    <p style="color: #666; text-align: center; padding: 50px 20px;">
+                        Enter a destination room number to find the shortest path from the main entrance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="pathFinderMC.js"></script>
+</body>
+</html>
