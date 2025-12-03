@@ -6,6 +6,7 @@ import './index.css';
 // Import your two screens
 import App from './App';
 import MapNavigation from './MapNavigation';
+import IndoorNavigation from "./IndoorNavigation.tsx";
 
 const root = ReactDOM.createRoot(
     document.getElementById('root') as HTMLElement
@@ -20,6 +21,9 @@ root.render(
 
                 {/* Route 2: The Map Screen */}
                 <Route path="/navigate" element={<MapNavigation />} />
+
+                {/* Route 3: The Indoor Navigation */}
+                <Route path="/indoor" element={<IndoorNavigation />} />
             </Routes>
         </BrowserRouter>
     </React.StrictMode>

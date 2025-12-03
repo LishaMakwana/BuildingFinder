@@ -1,10 +1,13 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useJsApiLoader, GoogleMap, DirectionsService, DirectionsRenderer } from '@react-google-maps/api';
-import { Navigation, ArrowLeft, Building2 } from "lucide-react";
+import { Navigation, ArrowLeft, Building2, Clock, MapPin } from "lucide-react";
 
 // --- CONFIGURATION ---
-const GOOGLE_MAPS_API_KEY = "AIzaSyA-8c035jJu4whDTfkefhxoVjml7A-DLFs"; // <--- PASTE KEY HERE
+const GOOGLE_MAPS_API_KEY = "AIzaSyA-8c035jJu4whDTfkefhxoVjml7A-DLFs";
+
+// We add "geometry" to perform distance calculations for the auto-refresh logic
+const libraries: ("places" | "geometry")[] = ["places", "geometry"];
 
 const mapOptions = {
     disableDefaultUI: true,
@@ -25,13 +28,20 @@ export default function MapNavigation() {
     // Retrieve data passed from Dashboard
     const targetBuilding = location.state?.targetBuilding;
 
+    // State
     const [userLocation, setUserLocation] = useState<{lat: number, lng: number} | null>(null);
     const [directionsResponse, setDirectionsResponse] = useState<google.maps.DirectionsResult | null>(null);
 
-    const { isLoaded } = useJsApiLoader({
+    // Route Stats (Time & Distance)
+    const [routeStats, setRouteStats] = useState<{ distance: string, duration: string } | null>(null);
+
+    // Track the last location we fetched directions from to avoid spamming the API
+    const lastFetchLocation = useRef<{lat: number, lng: number} | null>(null);
+
+    const { isLoaded, loadError } = useJsApiLoader({
         id: 'google-map-script',
         googleMapsApiKey: GOOGLE_MAPS_API_KEY,
-        libraries: ["places"]
+        libraries: libraries
     });
 
     useEffect(() => {
@@ -43,15 +53,30 @@ export default function MapNavigation() {
         if (navigator.geolocation) {
             const watchId = navigator.geolocation.watchPosition(
                 (position) => {
-                    setUserLocation({
+                    const newPos = {
                         lat: position.coords.latitude,
                         lng: position.coords.longitude
-                    });
+                    };
+                    setUserLocation(newPos);
+
+                    // --- LIVE RE-ROUTING LOGIC ---
+                    if (window.google && lastFetchLocation.current) {
+                        const distance = window.google.maps.geometry.spherical.computeDistanceBetween(
+                            newPos,
+                            lastFetchLocation.current
+                        );
+
+                        if (distance > 30) {
+                            setDirectionsResponse(null);
+                        }
+                    }
                 },
                 (error) => console.error("GPS Error:", error),
                 { enableHighAccuracy: true }
             );
             return () => navigator.geolocation.clearWatch(watchId);
+        } else {
+            alert("Geolocation is not supported by this browser.");
         }
     }, [targetBuilding, navigate]);
 
@@ -61,23 +86,37 @@ export default function MapNavigation() {
     ) => {
         if (response !== null && status === 'OK') {
             setDirectionsResponse(response);
+
+            // Extract Time and Distance
+            const leg = response.routes[0].legs[0];
+            setRouteStats({
+                distance: leg.distance?.text || "",
+                duration: leg.duration?.text || ""
+            });
+
+            if (userLocation) {
+                lastFetchLocation.current = userLocation;
+            }
+        } else {
+            if (status !== 'OK' && status !== 'OVER_QUERY_LIMIT') {
+                console.error("Directions error:", status);
+            }
         }
     };
 
-    // --- YOUR NEW FUNCTION ---
-    function startNavigation() {
-        // This function handles the "Enter Building" action
-        // For now, we just confirm arrival instead of navigating to a new screen
-        if (targetBuilding) {
-            alert(`You have arrived at ${targetBuilding.name}.`);
-        }
+    function handleEnterBuilding() {
+        alert("You have arrived at " + targetBuilding?.name + ". Switching to indoor navigation...");
+        // --- KEY CHANGE: Navigate to Indoor Screen ---
+        navigate("/indoor", { state: { building: targetBuilding } });
     }
+
+    if (loadError) return <div className="loading-screen"><p>Error loading Maps</p></div>;
 
     return (
         <div className="app-container">
             <div className="map-screen-wrapper">
 
-                {/* Floating Header */}
+                {/* Header */}
                 <div className="map-overlay-header">
                     <button className="map-back-button" onClick={() => navigate("/")}>
                         <ArrowLeft size={24} />
@@ -88,13 +127,13 @@ export default function MapNavigation() {
                     </div>
                 </div>
 
-                {/* Google Map Area */}
+                {/* Map */}
                 <div style={{ flex: 1, position: 'relative' }}>
                     {isLoaded && userLocation && targetBuilding ? (
                         <GoogleMap
                             mapContainerStyle={mapContainerStyle}
                             center={userLocation}
-                            zoom={18} // Zoomed in closer for arrival
+                            zoom={18}
                             options={mapOptions}
                         >
                             {!directionsResponse && (
@@ -105,7 +144,6 @@ export default function MapNavigation() {
                                         travelMode: google.maps.TravelMode.WALKING,
                                     }}
                                     callback={directionsCallback}
-                                    onLoad={() => console.log('DirectionsService loaded')}
                                 />
                             )}
 
@@ -126,16 +164,30 @@ export default function MapNavigation() {
                     ) : (
                         <div className="loading-screen">
                             <Navigation className="loading-spinner" />
-                            <p>Locating Satellites...</p>
+                            <p>Acquiring GPS Signal...</p>
                         </div>
                     )}
                 </div>
 
-                {/* Floating Footer Action */}
+                {/* Footer Controls */}
                 <div className="map-footer">
+                    {routeStats && (
+                        <div className="route-stats-container">
+                            <div className="route-stat-item">
+                                <Clock size={16} className="stat-icon" />
+                                <span className="stat-value">{routeStats.duration}</span>
+                            </div>
+                            <div className="stat-divider"></div>
+                            <div className="route-stat-item">
+                                <MapPin size={16} className="stat-icon" />
+                                <span className="stat-value">{routeStats.distance}</span>
+                            </div>
+                        </div>
+                    )}
+
                     <button
                         className="arrived-button"
-                        onClick={startNavigation} // <--- Connected here
+                        onClick={handleEnterBuilding}
                     >
                         <Building2 size={20} />
                         <span>Enter Building (Indoor Nav)</span>
