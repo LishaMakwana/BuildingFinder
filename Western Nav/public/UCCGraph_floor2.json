@@ -1,0 +1,380 @@
+{
+  "EX.1-L02": {
+    "floor": 2,
+    "x": 2047,
+    "y": 1090,
+    "type": "entrance",
+    "connections": ["H-TA101"]
+  },
+  "C146": {
+    "floor": 2,
+    "x": 1144,
+    "y": 1215,
+    "type": "room",
+    "connections": ["H-TA108"]
+  },
+  "C147A": {
+    "floor": 2,
+    "x": 688,
+    "y": 1347,
+    "type": "room",
+    "connections": ["H-TA108"]
+  },
+  "C147B": {
+    "floor": 2,
+    "x": 710,
+    "y": 1179,
+    "type": "room",
+    "connections": ["H-TA108"]
+  },
+  "W170-171": {
+    "floor": 2,
+    "x": 1322,
+    "y": 1246,
+    "type": "washroom",
+    "connections": ["H-TA111"]
+  },
+  "W165C-D": {
+    "floor": 2,
+    "x": 1046,
+    "y": 715,
+    "type": "washroom",
+    "connections": ["MUSTANG-LOUNGE"]
+  },
+  "W148": {
+    "floor": 2,
+    "x": 776,
+    "y": 801,
+    "type": "washroom",
+    "connections": ["H-TA107"]
+  },
+  "W145": {
+    "floor": 2,
+    "x": 1126,
+    "y": 812,
+    "type": "washroom",
+    "connections": ["H-TA107"]
+  },
+  "W151": {
+    "floor": 2,
+    "x": 597,
+    "y": 804,
+    "type": "washroom",
+    "connections": ["H-TA107"]
+  },
+  "W142-143": {
+    "floor": 2,
+    "x": 1304,
+    "y": 1246,
+    "type": "washroom",
+    "connections": ["H-TA105"]
+  },
+  "W105B-C": {
+    "floor": 2,
+    "x": 1734,
+    "y": 1332,
+    "type": "washroom",
+    "connections": ["SPOKE"]
+  },
+  "W1148-1149": {
+    "floor": 2,
+    "x": 954,
+    "y": 1882,
+    "type": "washroom",
+    "connections": ["H-TA153"]
+  },
+  "W1119": {
+    "floor": 2,
+    "x": 969,
+    "y": 2249,
+    "type": "washroom",
+    "connections": ["TA-151"]
+  },
+  "CENTER-SPOT": {
+    "floor": 2,
+    "x": 2146,
+    "y": 547,
+    "type": "other",
+    "connections": ["SERVERY", "H-190", "TIM-HORTONS","H-TA115"]
+  },
+  "SERVERY": {
+    "floor": 2,
+    "x": 1872,
+    "y": 449,
+    "type": "other",
+    "connections": ["CENTER-SPOT", "H-TA114"]
+  },
+  "PURPLE-STORE": {
+    "floor": 2,
+    "x": 1741,
+    "y": 828,
+    "type": "other",
+    "connections": ["H-TA115", "H-TA102"]
+  },
+  "TIM-HORTONS": {
+    "floor": 2,
+    "x": 1865,
+    "y": 660,
+    "type": "other",
+    "connections": ["CENTER-SPOT"]
+  },
+  "SPOKE": {
+    "floor": 2,
+    "x": 1763,
+    "y": 1586,
+    "type": "other",
+    "connections": ["W105B-C", "H-TA102", "H-TA105"]
+  },
+  "STARBUCKS-141": {
+    "floor": 2,
+    "x": 1508,
+    "y": 1191,
+    "type": "other",
+    "connections": ["H-TA102", "H-TA105"]
+  },
+  "MUSTANG-LOUNGE": {
+    "floor": 2,
+    "x": 1056,
+    "y": 484,
+    "type": "other",
+    "connections": ["W165C-D", "H-TA107", "ST22-L02", "H-TA111"]
+  },
+  "H-190": {
+    "floor": 2,
+    "x": 2586,
+    "y": 586,
+    "type": "hallway",
+    "connections": ["CENTER-SPOT", "H-TA115", "ST2-L02"]
+  },
+  "H-TA114": {
+    "floor": 2,
+    "x": 1636,
+    "y": 484,
+    "type": "hallway",
+    "connections": ["ELA-L02", "SERVERY"]
+  },
+  "H-TA115": {
+    "floor": 2,
+    "x": 2004,
+    "y": 879,
+    "type": "hallway",
+    "connections": ["PURPLE-STORE", "H-TA102", "H-TA115", "H-190", "CENTER-SPOT", "H-TA101", "ST4-L02"]
+  },
+  "H-TA151": {
+    "floor": 2,
+    "x": 1002,
+    "y": 2292,
+    "type": "hallway",
+    "connections": ["R1100", "ST21-L02", "W1119", "EL1-2-L02", "H-TA154", "H-TA152"]
+  },
+  "H-TA153": {
+    "floor": 2,
+    "x": 958,
+    "y": 1941,
+    "type": "hallway",
+    "connections": ["H-TA154", "H-TA156", "R1150", "W1148-1149"]
+  },
+  "H-TA154": {
+    "floor": 2,
+    "x": 925,
+    "y": 2109,
+    "type": "hallway",
+    "connections": ["H-TA153", "H-TA151"]
+  },
+  "H-TA156": {
+    "floor": 2,
+    "x": 1206,
+    "y": 1765,
+    "type": "hallway",
+    "connections": ["H-TA153", "H-TA157"]
+  },
+  "H-TA157": {
+    "floor": 2,
+    "x": 1056,
+    "y": 1632,
+    "type": "hallway",
+    "connections": ["H-TA156", "R1150", "R1140", "H-TA158"]
+  },
+  "H-TA158": {
+    "floor": 2,
+    "x": 885,
+    "y": 1539,
+    "type": "hallway",
+    "connections": ["H-TA157", "ST16-L02"]
+  },
+  "H-TA105": {
+    "floor": 2,
+    "x": 1388,
+    "y": 1320,
+    "type": "hallway",
+    "connections": ["W142-143", "H-TA102", "STARBUCKS-141", "H-TA106", "SPOKE"]
+  },
+  "H-TA106": {
+    "floor": 2,
+    "x": 1275,
+    "y": 1449,
+    "type": "hallway",
+    "connections": ["H-TA105"]
+  },
+  "H-TA107": {
+    "floor": 2,
+    "x": 911,
+    "y": 863,
+    "type": "hallway",
+    "connections": ["H-TA108", "H-TA110", "W151", "MUSTANG-LOUNGE", "W148", "ST19-L02", "W145", "H-TA102", "ST15-L02", "H-TA111"]
+  },
+  "H-TA108": {
+    "floor": 2,
+    "x": 856,
+    "y": 1172,
+    "type": "hallway",
+    "connections": ["H-TA108", "C147A", "C148B", "H-TA109"]
+  },
+  "H-TA109": {
+    "floor": 2,
+    "x": 725,
+    "y": 1480,
+    "type": "hallway",
+    "connections": ["H-TA108"]
+  },
+  "H-TA110": {
+    "floor": 2,
+    "x": 550,
+    "y": 894,
+    "type": "hallway",
+    "connections": ["H-TA107"]
+  },
+  "H-TA111": {
+    "floor": 2,
+    "x": 1446,
+    "y": 715,
+    "type": "hallway",
+    "connections": ["H-TA107", "H-TA102", "W170-171", "ELBDE-L02", "H-TA112", "H-TA113", "MUSTANG-LOUNGE"]
+  },
+  "H-TA112": {
+    "floor": 2,
+    "x": 1450,
+    "y": 375,
+    "type": "hallway",
+    "connections": ["H-TA111", "ST6-L02"]
+  },
+  "H-TA113": {
+    "floor": 2,
+    "x": 1556,
+    "y": 465,
+    "type": "hallway",
+    "connections": ["H-TA111", "H-TA114"]
+  },
+  "H-TA101": {
+    "floor": 2,
+    "x": 1985,
+    "y": 1027,
+    "type": "hallway",
+    "connections": ["EX.1-L02", "H-TA102", "H-TA115"]
+  },
+  "H-TA102": {
+    "floor": 2,
+    "x": 1719,
+    "y": 1031,
+    "type": "hallway",
+    "connections": ["H-TA101", "SPOKE", "STARBUCKS-141", "H-TA105", "ST15-L02", "H-TA111", "PURPLE-STORE", "H-TA115"]
+  },
+  "EL1-2-L02": {
+    "floor": 2,
+    "x": 1060,
+    "y": 2253,
+    "type": "elevator",
+    "connections": ["H-TA151", "EL1-2-L01", "EL1-2-L03"]
+  },
+  "ELBDE-L02": {
+    "floor": 2,
+    "x": 1519,
+    "y": 594,
+    "type": "elevator",
+    "connections": ["ELBDE-L03", "ELBDE-L01", "H-TA111"]
+  },
+  "ELA-L02": {
+    "floor": 2,
+    "x": 1574,
+    "y": 543,
+    "type": "elevator",
+    "connections": ["ELA-L01", "ELA-L03", "H-TA114"]
+  },
+  "ST2-L02": {
+    "floor": 2,
+    "x": 2426,
+    "y": 262,
+    "type": "stairs",
+    "connections": ["H-190", "ST2-L01", "ST2-L03"]
+  },
+  "ST22-L02": {
+    "floor": 2,
+    "x": 1333,
+    "y": 277,
+    "type": "stairs",
+    "connections": ["MUSTANG-LOUNGE"]
+  },
+  "ST19-L02": {
+    "floor": 2,
+    "x": 1024,
+    "y": 801,
+    "type": "stairs",
+    "connections": ["H-TA107", "ST19-L01"]
+  },
+  "ST4-L02": {
+    "floor": 2,
+    "x": 2251,
+    "y": 793,
+    "type": "stairs",
+    "connections": ["H-TA115", "ST4-L01"]
+  },
+  "ST6-L02": {
+    "floor": 2,
+    "x": 1548,
+    "y": 371,
+    "type": "stairs",
+    "connections": ["ST6-L01", "ST6-L03", "H-TA112"]
+  },
+  "ST15-L02": {
+    "floor": 2,
+    "x": 1297,
+    "y": 1054,
+    "type": "stairs",
+    "connections": ["ST15-L01", "ST15-L03", "H-TA107", "H-TA102"]
+  },
+  "ST16-L02": {
+    "floor": 2,
+    "x": 1086,
+    "y": 1558,
+    "type": "stairs",
+    "connections": ["ST16-L01", "ST16-L03", "H-TA158"]
+  },
+  "ST21-L02": {
+    "floor": 2,
+    "x": 1184,
+    "y": 2371,
+    "type": "stairs",
+    "connections": ["ST21-L03", "H-TA151"]
+  },
+  "R1100": {
+    "floor": 2,
+    "x": 1067,
+    "y": 2347,
+    "type": "room",
+    "connections": ["H-TA151"]
+  },
+  "R1150": {
+    "floor": 2,
+    "x": 1078,
+    "y": 1683,
+    "type": "room",
+    "connections": ["H-TA153", "H-TA157"]
+  },
+  "R1140": {
+    "floor": 2,
+    "x": 852,
+    "y": 1687,
+    "type": "room",
+    "connections": ["H-TA157"]
+  }
+}

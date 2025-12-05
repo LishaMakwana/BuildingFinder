@@ -1,0 +1,226 @@
+{
+  "ELDE-L04": {
+    "floor": 4,
+    "x": 1486,
+    "y": 652,
+    "type": "elevator",
+    "connections": ["ELBDE-L03", "H-TA308"]
+  },
+  "EL1-2-L04": {
+    "floor": 4,
+    "x": 1035,
+    "y": 2230,
+    "type": "elevator",
+    "connections": ["EL1-2-L03", "H-TA351"]
+  },
+  "W3119": {
+    "floor": 4,
+    "x": 954,
+    "y": 2230,
+    "type": "washroom",
+    "connections": ["H-TA351"]
+  },
+  "W346-347": {
+    "floor": 4,
+    "x": 1282,
+    "y": 1250,
+    "type": "washroom",
+    "connections": ["H-TA302"]
+  },
+  "W364-366": {
+    "floor": 4,
+    "x": 2106,
+    "y": 750,
+    "type": "washroom",
+    "connections": ["H-TA311", "H-TA313"]
+  },
+  "W3148-3149": {
+    "floor": 4,
+    "x": 944,
+    "y": 1867,
+    "type": "washroom",
+    "connections": ["H-TA355"]
+  },
+  "R3140": {
+    "floor": 4,
+    "x": 896,
+    "y": 1730,
+    "type": "room",
+    "connections": ["H-TA358", "H-TA357", "H-TA356"]
+  },
+  "R3150-3154": {
+    "floor": 4,
+    "x": 1166,
+    "y": 1750,
+    "type": "room",
+    "connections": ["H-TA357"]
+  },
+  "R3130-3139": {
+    "floor": 4,
+    "x": 1202,
+    "y": 2105,
+    "type": "room",
+    "connections": ["H-TA354", "H-TA351"]
+  },
+  "R340": {
+    "floor": 4,
+    "x": 1446,
+    "y": 1371,
+    "type": "room",
+    "connections": ["H-TA302"]
+  },
+  "R318": {
+    "floor": 4,
+    "x": 1676,
+    "y": 1343,
+    "type": "room",
+    "connections": ["H-TA303"]
+  },
+  "R301-316": {
+    "floor": 4,
+    "x": 1909,
+    "y": 1250,
+    "type": "room",
+    "connections": ["H-TA303"]
+  },
+  "H-TA311": {
+    "floor": 4,
+    "x": 1851,
+    "y": 867,
+    "type": "hallway",
+    "connections": ["H-TA312", "H-TA313", "W364-366"]
+  },
+  "H-TA312": {
+    "floor": 4,
+    "x": 1610,
+    "y": 1058,
+    "type": "hallway",
+    "connections": ["H-TA311", "H-TA302", "H-TA303"]
+  },
+  "H-TA313": {
+    "floor": 4,
+    "x": 2218,
+    "y": 808,
+    "type": "hallway",
+    "connections": ["W364-366", "H-TA311"]
+  },
+  "H-TA308": {
+    "floor": 4,
+    "x": 1406,
+    "y": 734,
+    "type": "hallway",
+    "connections": ["H-TA310", "ELDE-L04"]
+  },
+  "H-TA301": {
+    "floor": 4,
+    "x": 1348,
+    "y": 1051,
+    "type": "hallway",
+    "connections": ["ST15-L04", "H-TA302", "H-TA310"]
+  },
+  "H-TA302": {
+    "floor": 4,
+    "x": 1406,
+    "y": 1246,
+    "type": "hallway",
+    "connections": ["H-TA301", "H-TA312", "H-TA303", "W346-347", "R340", "H-TA305"]
+  },
+  "H-TA303": {
+    "floor": 4,
+    "x": 1676,
+    "y": 1179,
+    "type": "hallway",
+    "connections": ["H-TA302", "R318", "H-TA312"]
+  },
+  "H-TA305": {
+    "floor": 4,
+    "x": 1133,
+    "y": 1492,
+    "type": "hallway",
+    "connections": ["H-TA302", "H-TA306"]
+  },
+  "H-TA306": {
+    "floor": 4,
+    "x": 951,
+    "y": 1492,
+    "type": "hallway",
+    "connections": ["H-TA305", "ST16-L04"]
+  },
+  "H-TA351": {
+    "floor": 4,
+    "x": 1013,
+    "y": 2281,
+    "type": "hallway",
+    "connections": ["R3130-3139", "W3119", "H-TA352", "EL1-2-L04", "H-TA354", "ST21-L04"]
+  },
+  "H-TA352": {
+    "floor": 4,
+    "x": 911,
+    "y": 2183,
+    "type": "hallway",
+    "connections": ["H-TA351", "H-TA353", "R3130-3139"]
+  },
+  "H-TA353": {
+    "floor": 4,
+    "x": 903,
+    "y": 2039,
+    "type": "hallway",
+    "connections": ["H-TA352", "H-TA355", "R3130-3139"]
+  },
+  "H-TA354": {
+    "floor": 4,
+    "x": 1115,
+    "y": 2093,
+    "type": "hallway",
+    "connections": ["R3130-3139", "H-TA355", "H-TA351"]
+  },
+  "H-TA355": {
+    "floor": 4,
+    "x": 940,
+    "y": 1929,
+    "type": "hallway",
+    "connections": ["R3130-3139", "H-TA353", "H-TA354", "H-TA356", "H-TA357", "W3148-3149"]
+  },
+  "H-TA356": {
+    "floor": 4,
+    "x": 780,
+    "y": 1886,
+    "type": "hallway",
+    "connections": ["H-TA355", "R3140"]
+  },
+  "H-TA357": {
+    "floor": 4,
+    "x": 1100,
+    "y": 1742,
+    "type": "hallway",
+    "connections": ["R3140", "H-TA355", "R3150-3154", "H-TA358"]
+  },
+  "H-TA358": {
+    "floor": 4,
+    "x": 1020,
+    "y": 1625,
+    "type": "hallway",
+    "connections": ["H-TA357", "R3140"]
+  },
+  "ST15-L04": {
+    "floor": 4,
+    "x": 1297,
+    "y": 1043,
+    "type": "stairs",
+    "connections": ["H-TA301", "ST15-L03"]
+  },
+  "ST16-L04": {
+    "floor": 4,
+    "x": 1067,
+    "y": 1554,
+    "type": "stairs",
+    "connections": ["H-TA306", "ST16-L03"]
+  },
+  "ST21-L04": {
+    "floor": 4,
+    "x": 1158,
+    "y": 2359,
+    "type": "stairs",
+    "connections": ["ST21-L03", "H-TA351"]
+  }
+}

@@ -23,9 +23,9 @@ interface Building {
 
 // --- MOCK DATA ---
 const buildings: Building[] = [
-    { name: "Spencer Engineering Building", code: "SEB", description: "Engineering programs and labs", location: { lat: 43.00562, lng: -81.27603 } },
-    { name: "Middlesex College", code: "MC", description: "Social Science departments", location: { lat: 43.00943, lng: -81.27033 } },
-    { name: "Natural Sciences Centre", code: "NATSCI", description: "Labs and science classrooms", location: { lat: 43.01042, lng: -81.27293 } },
+    { name: "University Community Centre", code: "UCC", description: "Student Hub at Western", location: { lat: 43.00859, lng: -81.27591 } },
+    { name: "Middlesex College", code: "MC", description: "Social Science departments", location: { lat: 43.00932, lng: -81.27053 } },
+    //{ name: "Natural Sciences Centre", code: "NATSCI", description: "Labs and science classrooms", location: { lat: 43.01042, lng: -81.27293 } },
 ];
 
 // --- DASHBOARD COMPONENT ---
